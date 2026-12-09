@@ -67,7 +67,7 @@ public class LibraryControlMain {
         // Magazine mag4 = new Magazine("Rolling Stone", "Penske Media", 278, "Music & Entertainment");
         
         /* Todo 3   - Let the user repeatedly choose one of the following options:
-         *        1. Borrow a item - list all items and let the user coohse which 
+         *        1. Borrow an item - list all items and let the user choose which 
          *        2. Exit
          *    - Perform the appropriate action based on the user's choice.
          *    - Continue showing the menu until the user chooses to exit.
