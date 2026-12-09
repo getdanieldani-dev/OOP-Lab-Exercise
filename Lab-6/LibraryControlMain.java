@@ -71,7 +71,7 @@ public class LibraryControlMain {
          *        2. Exit
          *    - Perform the appropriate action based on the user's choice.
          *    - Continue showing the menu until the user chooses to exit.
-         *    - use member1 as th user
+         *    - use member1 as the user
          */
     }
 }
