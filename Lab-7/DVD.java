@@ -28,14 +28,5 @@ public class DVD extends LibraryItem {
         System.out.println("Rating: " + rating);
         System.out.println("Studio: " + studio);
     }
-
-    
-    
-    // TODO 4: Add a DVD-specific method
-    // playTrailer() { ... }
-    // prints "Playing Trailer"
-    
-    // TODO 5: Add getter methods for all DVD-specific properties
-    
     
 }
