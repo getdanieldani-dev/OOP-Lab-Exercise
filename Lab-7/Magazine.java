@@ -45,11 +45,5 @@ public class Magazine extends LibraryItem {
         }
     }
     
-    // TODO 5: Add Magazine-specific method
-    // Example: public void browseArticles() { ... }
-    // prints "Borowsing Article"
-    
-    // TODO 6: Add getter methods for all Magazine-specific properties
-    
     
 }
